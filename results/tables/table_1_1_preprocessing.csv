@@ -1,0 +1,12 @@
+Configuration,Change Under Test,Target Size,Filter,Contrast,Normalization,Feature Count,Time Per Image (ms),VAL Accuracy (%)
+"1. Baseline (96x96, No Filter, No Contrast, No Norm)",Baseline,96x96,None,None,None,477,6.89,15.49
+2. Mean Filter (3x3),Mean Filter,96x96,mean,None,None,477,7.26,15.62
+"3. Gaussian Filter (5x5, sigma=1.0)",Gaussian Filter,96x96,gaussian,None,None,477,7.59,15.35
+4. Median Filter (3x3),Median Filter,96x96,median,None,None,477,8.5,16.85
+5. Histogram Equalization,Histogram Equalization,96x96,None,equalization,None,477,8.28,15.35
+6. Contrast Stretching (2%-98%),Contrast Stretching,96x96,None,stretching,None,477,7.86,16.85
+7. Min-Max Normalization,Min-Max Normalization,96x96,None,None,min_max,477,6.92,14.27
+8. Z-Score Normalization,Z-Score Normalization,96x96,None,None,z_score,477,7.07,13.18
+9. Resizing 64x64,Resolution 64x64,64x64,None,None,None,477,4.1,16.3
+10. Resizing 128x128,Resolution 128x128,128x128,None,None,None,477,10.78,17.66
+11. Final Pipeline (128x128 + Gaussian + Contrast Stretching),Final Pipeline (Combined),128x128,gaussian,stretching,None,477,12.26,16.03

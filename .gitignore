@@ -1,0 +1,9 @@
+# Read-only dataset directory (do not track in git)
+Dataset/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+.pytest_cache/

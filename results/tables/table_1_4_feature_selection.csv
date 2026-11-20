@@ -1,0 +1,4 @@
+k,VAL Accuracy (%),VAL Macro-F1,TEST Accuracy (%),TEST Macro-F1,Selection Time (s),Selected Features Breakdown
+20,81.52,0.8082,80.21,0.7944,9.92,Method 2: Pretrained Transformer Backbone (Swin-Tiny): 20
+50,87.5,0.8726,86.78,0.8638,24.8,Method 2: Pretrained Transformer Backbone (Swin-Tiny): 50
+100,89.27,0.8899,88.66,0.8837,49.59,Method 2: Pretrained Transformer Backbone (Swin-Tiny): 100

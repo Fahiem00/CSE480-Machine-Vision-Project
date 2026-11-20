@@ -1,0 +1,10 @@
+Feature Set,Feature Count,1-NN VAL Acc (%),1-NN VAL Macro-F1,Tuned K-NN Setting,Tuned VAL Acc (%),Tuned VAL Macro-F1,1-NN TEST Acc (%),1-NN TEST Macro-F1,Tuned TEST Acc (%),Tuned TEST Macro-F1
+colour,88,10.05,0.0982,"K=3, euclidean",10.05,0.0984,5.51,0.0567,5.67,0.0584
+LBP,295,12.36,0.1207,"K=5, cosine",14.4,0.1394,7.55,0.0735,7.5,0.0736
+GLCM,40,7.61,0.0753,"K=5, cosine",9.1,0.0872,5.61,0.057,6.51,0.0638
+HOG,1764,8.83,0.0862,"K=3, cosine",13.59,0.1293,6.02,0.0586,8.75,0.0854
+pooled HOG,54,7.74,0.0749,"K=3, euclidean",7.47,0.0722,5.45,0.0545,5.53,0.055
+all handcrafted,2241,13.59,0.1303,"K=15, cosine",16.03,0.1539,8.48,0.0818,11.09,0.107
+Backbone,768,90.9,0.9087,"K=9, cosine",91.58,0.9147,87.54,0.8736,89.7,0.8944
+BoVW,100,7.74,0.0764,"K=9, euclidean",9.38,0.0922,5.51,0.0556,7.03,0.0695
+ALL,3109,71.47,0.7089,"K=15, cosine",81.11,0.8086,67.27,0.6634,78.9,0.7834

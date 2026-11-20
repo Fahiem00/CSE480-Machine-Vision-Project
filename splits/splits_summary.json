@@ -1,0 +1,346 @@
+{
+  "seed": 42,
+  "val_ratio": 0.2,
+  "total_images": 7349,
+  "train_count": 2944,
+  "val_count": 736,
+  "test_count": 3669,
+  "official_trainval_count": 3680,
+  "official_test_count": 3669,
+  "num_classes": 37,
+  "class_breakdown": {
+    "1": {
+      "breed_name": "Abyssinian",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 98,
+      "trainval_total": 100,
+      "total": 198
+    },
+    "2": {
+      "breed_name": "american_bulldog",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "3": {
+      "breed_name": "american_pit_bull_terrier",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "4": {
+      "breed_name": "basset_hound",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "5": {
+      "breed_name": "beagle",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "6": {
+      "breed_name": "Bengal",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "7": {
+      "breed_name": "Birman",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "8": {
+      "breed_name": "Bombay",
+      "species": "Cat",
+      "train": 77,
+      "val": 19,
+      "test": 88,
+      "trainval_total": 96,
+      "total": 184
+    },
+    "9": {
+      "breed_name": "boxer",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 99,
+      "trainval_total": 100,
+      "total": 199
+    },
+    "10": {
+      "breed_name": "British_Shorthair",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "11": {
+      "breed_name": "chihuahua",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "12": {
+      "breed_name": "Egyptian_Mau",
+      "species": "Cat",
+      "train": 74,
+      "val": 19,
+      "test": 97,
+      "trainval_total": 93,
+      "total": 190
+    },
+    "13": {
+      "breed_name": "english_cocker_spaniel",
+      "species": "Dog",
+      "train": 77,
+      "val": 19,
+      "test": 100,
+      "trainval_total": 96,
+      "total": 196
+    },
+    "14": {
+      "breed_name": "english_setter",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "15": {
+      "breed_name": "german_shorthaired",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "16": {
+      "breed_name": "great_pyrenees",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "17": {
+      "breed_name": "havanese",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "18": {
+      "breed_name": "japanese_chin",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "19": {
+      "breed_name": "keeshond",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 99,
+      "trainval_total": 100,
+      "total": 199
+    },
+    "20": {
+      "breed_name": "leonberger",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "21": {
+      "breed_name": "Maine_Coon",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "22": {
+      "breed_name": "miniature_pinscher",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "23": {
+      "breed_name": "newfoundland",
+      "species": "Dog",
+      "train": 77,
+      "val": 19,
+      "test": 100,
+      "trainval_total": 96,
+      "total": 196
+    },
+    "24": {
+      "breed_name": "Persian",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "25": {
+      "breed_name": "pomeranian",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "26": {
+      "breed_name": "pug",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "27": {
+      "breed_name": "Ragdoll",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "28": {
+      "breed_name": "Russian_Blue",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "29": {
+      "breed_name": "saint_bernard",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "30": {
+      "breed_name": "samoyed",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "31": {
+      "breed_name": "scottish_terrier",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 99,
+      "trainval_total": 100,
+      "total": 199
+    },
+    "32": {
+      "breed_name": "shiba_inu",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "33": {
+      "breed_name": "Siamese",
+      "species": "Cat",
+      "train": 79,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 99,
+      "total": 199
+    },
+    "34": {
+      "breed_name": "Sphynx",
+      "species": "Cat",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "35": {
+      "breed_name": "staffordshire_bull_terrier",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 89,
+      "trainval_total": 100,
+      "total": 189
+    },
+    "36": {
+      "breed_name": "wheaten_terrier",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    },
+    "37": {
+      "breed_name": "yorkshire_terrier",
+      "species": "Dog",
+      "train": 80,
+      "val": 20,
+      "test": 100,
+      "trainval_total": 100,
+      "total": 200
+    }
+  }
+}
