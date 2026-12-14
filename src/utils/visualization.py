@@ -103,13 +103,13 @@ def plot_breed_feature_comparisons(
     save_path: str = "results/figures/fig_1_3_breed_feature_visualizations.png",
 ) -> None:
     """
-    Plots Color histograms, LBP histograms, and GLCM radar/bar comparisons for sample breeds.
+    Plots Color histograms, LBP histograms, and GLCM Haralick statistics for sample breeds.
     """
     os.makedirs(os.path.dirname(save_path), exist_ok=True)
     n_breeds = len(breed_data)
 
-    fig, axes = plt.subplots(n_breeds, 3, figsize=(15, 3.5 * n_breeds))
-    fig.suptitle("Handcrafted Feature Profiles Across Different Pet Breeds", fontsize=15, y=0.99)
+    fig, axes = plt.subplots(n_breeds, 4, figsize=(20, 3.5 * n_breeds))
+    fig.suptitle("Handcrafted Feature Profiles Across Different Pet Breeds: Color, LBP & GLCM", fontsize=16, y=0.99)
 
     for i, b in enumerate(breed_data):
         bname = b["breed_name"]
@@ -120,7 +120,7 @@ def plot_breed_feature_comparisons(
         axes[i, 0].set_title(f"{bname} ({spec})", fontsize=11, fontweight="bold")
         axes[i, 0].axis("off")
 
-        # Col 1: Color Histograms (R, G, B, Hue)
+        # Col 1: Color Histograms (R, G, B)
         r_hist = b["color_hist_r"]
         g_hist = b["color_hist_g"]
         b_hist = b["color_hist_b"]
@@ -137,6 +137,20 @@ def plot_breed_feature_comparisons(
         axes[i, 2].bar(range(len(lbp_hist)), lbp_hist, color="purple", width=0.8, alpha=0.7)
         axes[i, 2].set_title(f"{bname}: Global Uniform LBP (59 bins)", fontsize=10)
         axes[i, 2].grid(True, alpha=0.3)
+
+        # Col 3: GLCM Haralick Statistics
+        glcm_stats = b.get("glcm_stats", {})
+        stat_names = list(glcm_stats.keys())
+        stat_vals = list(glcm_stats.values())
+        y_pos = np.arange(len(stat_names))
+        axes[i, 3].barh(y_pos, stat_vals, color="#2b5c8f", alpha=0.85, edgecolor="black")
+        axes[i, 3].set_yticks(y_pos)
+        axes[i, 3].set_yticklabels(stat_names, fontsize=9)
+        axes[i, 3].invert_yaxis()
+        axes[i, 3].set_title(f"{bname}: GLCM Haralick Metrics", fontsize=10)
+        axes[i, 3].grid(True, axis="x", linestyle=":", alpha=0.6)
+        for idx, val in enumerate(stat_vals):
+            axes[i, 3].text(val * 1.02, idx, f"{val:.2f}", va="center", fontsize=8)
 
     plt.tight_layout()
     plt.savefig(save_path, dpi=200, bbox_inches="tight")
