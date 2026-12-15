@@ -1,0 +1,7 @@
+block,input_shape,output_shape,params,status
+stage 1 (with stem),3 x 224 x 224,96 x 56 x 56,242784,"pretrained, frozen"
+stage 2,96 x 56 x 56,192 x 28 x 28,992256,"pretrained, frozen"
+stage 3,192 x 28 x 28,384 x 14 x 14,11112960,"pretrained, fine-tuned"
+stage 4,384 x 14 x 14,768 x 7 x 7,15470592,"pretrained, fine-tuned"
+final LayerNorm,768 x 1 x 1,768 x 1 x 1,1536,"pretrained, fine-tuned"
+head: Dropout + Linear(37),768,37,28453,new

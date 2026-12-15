@@ -1,0 +1,6 @@
+setting,split,lr,epoch,miou,iou_pet,iou_background,iou_border,pixel_acc,train_min,gpu,ms_per_image
+lr=0.001,VAL,0.001,2,0.7679,0.8629,0.9264,0.5143,0.9212,3.0079,Tesla T4,
+lr=0.0003,VAL,0.0003,19,0.8106,0.8924,0.9433,0.5961,0.9376,10.5799,Tesla T4,
+lr=0.0001,VAL,0.0001,17,0.812,0.8936,0.9441,0.5984,0.9376,9.75,Tesla T4,
+chosen model,VAL,0.0001,17,0.812,0.8936,0.9441,0.5984,0.9376,9.75,Tesla T4,9.2395
+chosen model,TEST,0.0001,17,0.8126,0.8864,0.9417,0.6099,0.9353,9.75,Tesla T4,9.2395

@@ -1,0 +1,6 @@
+block,input_shape,output_shape,params,status
+stage 1 (with stem),3 x 224 x 224,56 x 56 x 96,229590,"pretrained, frozen"
+stage 2,56 x 56 x 96,28 x 28 x 192,966252,"pretrained, frozen"
+stage 3,28 x 28 x 192,14 x 14 x 384,10955400,"pretrained, frozen"
+stage 4,14 x 14 x 384,7 x 7 x 768,15366576,"pretrained, frozen"
+final LayerNorm,7 x 7 x 768,7 x 7 x 768,1536,"pretrained, frozen"

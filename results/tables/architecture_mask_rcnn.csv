@@ -1,0 +1,12 @@
+block,input_shape,output_shape,params,status
+ResNet-50 stem,3 x 480 x 640,64 x 240 x 320,9408,"pretrained, frozen"
+ResNet-50 layer1,64 x 120 x 160,256 x 120 x 160,212992,"pretrained, frozen"
+ResNet-50 layer2,256 x 120 x 160,512 x 60 x 80,1212416,"pretrained, fine-tuned"
+ResNet-50 layer3,512 x 60 x 80,1024 x 30 x 40,7077888,"pretrained, fine-tuned"
+ResNet-50 layer4,1024 x 30 x 40,2048 x 15 x 20,14942208,"pretrained, fine-tuned"
+FPN,256 x 120 x 160; 512 x 60 x 80; 1024 x 30 x 40; 2048 x 15 x 20,256 x 120 x 160; 256 x 60 x 80; 256 x 30 x 40; 256 x 15 x 20; 256 x 8 x 10,3344384,"pretrained, fine-tuned"
+RPN head,256 x 120 x 160; 256 x 60 x 80; 256 x 30 x 40; 256 x 15 x 20; 256 x 8 x 10,3 x 120 x 160; 3 x 60 x 80; 3 x 30 x 40; 3 x 15 x 20; 3 x 8 x 10; 12 x 120 x 160; 12 x 60 x 80; 12 x 30 x 40; 12 x 15 x 20; 12 x 8 x 10,593935,"pretrained, fine-tuned"
+box head,256 x 7 x 7,1024,13895680,"pretrained, fine-tuned"
+box predictor (2 classes),1024,2; 8,10250,new
+mask head,256 x 14 x 14,256 x 14 x 14,2360320,"pretrained, fine-tuned"
+mask predictor (2 classes),256 x 14 x 14,2 x 28 x 28,262914,new

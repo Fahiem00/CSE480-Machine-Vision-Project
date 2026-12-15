@@ -1,0 +1,8 @@
+{
+  "gpu": "none",
+  "vram_gb": 0,
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_cores": 2,
+  "torch": "2.14.1+cpu",
+  "cuda": null
+}

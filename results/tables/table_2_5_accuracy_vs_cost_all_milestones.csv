@@ -1,0 +1,26 @@
+milestone,config,val_acc,test_acc,cpu_ms,note,gpu_ms,pareto_cpu
+M1,"colour, 1-NN",10.05,5.51,17.938000000000002,upper bound: M1 timed all handcrafted families together,,False
+M1,"colour, K-NN",10.05,5.67,18.004,upper bound: M1 timed all handcrafted families together,,False
+M1,"LBP, 1-NN",12.36,7.55,17.938000000000002,upper bound: M1 timed all handcrafted families together,,False
+M1,"LBP, K-NN",14.4,7.5,17.986,upper bound: M1 timed all handcrafted families together,,False
+M1,"GLCM, 1-NN",7.61,5.61,17.938000000000002,upper bound: M1 timed all handcrafted families together,,False
+M1,"GLCM, K-NN",9.1,6.51,17.986,upper bound: M1 timed all handcrafted families together,,False
+M1,"HOG, 1-NN",8.83,6.02,17.938000000000002,upper bound: M1 timed all handcrafted families together,,False
+M1,"HOG, K-NN",13.59,8.75,18.004,upper bound: M1 timed all handcrafted families together,,True
+M1,"pooled HOG, 1-NN",7.74,5.45,17.938000000000002,upper bound: M1 timed all handcrafted families together,,False
+M1,"pooled HOG, K-NN",7.47,5.53,18.004,upper bound: M1 timed all handcrafted families together,,False
+M1,"all handcrafted, 1-NN",13.59,8.48,17.938000000000002,,,True
+M1,"all handcrafted, K-NN",16.03,11.09,18.019000000000002,,,True
+M1,"Backbone, 1-NN",90.9,87.54,53.348,,,True
+M1,"Backbone, K-NN",91.58,89.7,53.418,,,True
+M1,"BoVW, 1-NN",7.74,5.51,18.038,,,False
+M1,"BoVW, K-NN",9.38,7.03,18.107999999999997,,,False
+M1,"ALL, 1-NN",71.47,67.27,88.548,,,False
+M1,"ALL, K-NN",81.11,78.9,88.62899999999999,,,False
+M1,"mRMR k=20, K-NN",81.52,80.21,53.429,"all selected features are Swin-T features, so only Swin-T must run",,False
+M1,"mRMR k=50, K-NN",87.5,86.78,53.429,"all selected features are Swin-T features, so only Swin-T must run",,False
+M1,"mRMR k=100, K-NN",89.27,88.66,53.429,"all selected features are Swin-T features, so only Swin-T must run",,False
+M2,resnet50 fine-tuned,95.9239,92.423,152.2385,,6.9081,False
+M2,swin_t fine-tuned,95.788,92.9136,173.6456,,19.5762,False
+M2,convnext_tiny fine-tuned,96.7391,93.595,148.7158,,7.48,False
+M2,convnext_tiny tuned,97.41847826086956,94.52166802943582,130.73534257576588,,8.040316819997315,True

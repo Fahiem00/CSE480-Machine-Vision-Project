@@ -1,0 +1,4 @@
+model,images,mean_iou,median_iou,wins_percent
+U-Net,3662,0.9156,0.9303,47.515
+Mask R-CNN,3662,0.9213,0.9328,52.485
+"U-Net, strict pet pixels only (for reference)",3662,0.8718,0.8938,

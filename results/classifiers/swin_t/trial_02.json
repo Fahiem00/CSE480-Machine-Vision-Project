@@ -1,0 +1,18 @@
+{
+  "model": "swin_t",
+  "trial": 2,
+  "laptop": "A",
+  "lr": 3e-05,
+  "frozen": 0,
+  "wd": 0.05,
+  "batch": 32,
+  "dropout": 0.2,
+  "label_smoothing": 0.0,
+  "aug": "medium",
+  "val_acc": 0.9551630434782609,
+  "val_f1": 0.95493366621015,
+  "best_epoch": 9,
+  "epochs_run": 14,
+  "train_minutes": 5.561923650900523,
+  "gpu": "Tesla T4"
+}

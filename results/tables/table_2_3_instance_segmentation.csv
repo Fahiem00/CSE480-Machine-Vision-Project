@@ -1,0 +1,5 @@
+setting,split,lr,epoch,box_ap50,box_ap,mask_ap50,mask_ap,train_min,gpu,ms_per_image
+lr=0.005,VAL,0.005,7,0.9883,0.8814,0.9883,0.8528,31.2113,Tesla T4,
+lr=0.01,VAL,0.01,6,0.9881,0.8746,0.9881,0.8518,31.119,Tesla T4,
+chosen model,VAL,0.005,7,0.9883,0.8814,0.9883,0.8528,31.2113,Tesla T4,38.5696
+chosen model,TEST,0.005,7,0.9887,0.8821,0.9882,0.8626,31.2113,Tesla T4,38.5696

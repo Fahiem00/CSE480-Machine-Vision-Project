@@ -1,0 +1,5 @@
+model,chosen_trial,best_epoch,val_acc,val_f1,test_acc,test_f1,params_M,trainable_M,frozen_M,new_head_params,size_MB,train_min_chosen,train_min_all_trials,gpu_ms_bs1,gpu_ms_bs32,cpu_ms_bs1,train_gpu,timing_gpu,timing_cpu
+resnet50,2.0,10.0,95.9239,0.9596,92.423,0.9232,23.5838,23.5838,0.0,75813,94.6483,4.194,18.0786,6.9081,1.2622,152.2385,Tesla T4,Tesla T4,Intel(R) Xeon(R) CPU @ 2.00GHz
+swin_t,3.0,16.0,95.788,0.958,92.9136,0.9279,27.5478,26.352,1.1958,28453,110.4803,5.8586,22.8276,19.5762,2.5292,173.6456,Tesla T4,Tesla T4,Intel(R) Xeon(R) CPU @ 2.00GHz
+convnext_tiny,3.0,8.0,96.7391,0.9676,93.595,0.935,27.8486,26.6135,1.235,28453,111.4538,3.6935,17.287,7.48,1.6751,148.7158,Tesla T4,Tesla T4,Intel(R) Xeon(R) CPU @ 2.00GHz
+"M1 best: frozen Swin-T + K-NN (K=9, cosine)",,,91.58,0.9147,89.7,0.8944,27.52,0.0,27.52,0,,,,,,53.418,,,

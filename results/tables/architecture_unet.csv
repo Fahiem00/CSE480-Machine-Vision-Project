@@ -1,0 +1,12 @@
+block,input_shape,output_shape,params,status
+encoder stem,3 x 256 x 256,64 x 128 x 128,9536,"pretrained, fine-tuned"
+encoder layer1,64 x 64 x 64,64 x 64 x 64,221952,"pretrained, fine-tuned"
+encoder layer2,64 x 64 x 64,128 x 32 x 32,1116416,"pretrained, fine-tuned"
+encoder layer3,128 x 32 x 32,256 x 16 x 16,6822400,"pretrained, fine-tuned"
+encoder layer4,256 x 16 x 16,512 x 8 x 8,13114368,"pretrained, fine-tuned"
+decoder block 1,512 x 8 x 8,256 x 16 x 16,2360320,new
+decoder block 2,256 x 16 x 16,128 x 32 x 32,590336,new
+decoder block 3,128 x 32 x 32,64 x 64 x 64,147712,new
+decoder block 4,64 x 64 x 64,32 x 128 x 128,46208,new
+decoder block 5,32 x 128 x 128,16 x 256 x 256,6976,new
+segmentation head,16 x 256 x 256,3 x 256 x 256,435,new

@@ -1,0 +1,18 @@
+{
+  "model": "resnet50",
+  "trial": 1,
+  "laptop": "A",
+  "lr": 0.0001,
+  "frozen": 0,
+  "wd": 0.05,
+  "batch": 32,
+  "dropout": 0.2,
+  "label_smoothing": 0.0,
+  "aug": "medium",
+  "val_acc": 0.9578804347826086,
+  "val_f1": 0.9581358026072316,
+  "best_epoch": 13,
+  "epochs_run": 18,
+  "train_minutes": 5.2169137597084045,
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,14 @@
+{
+  "size_MB": 111.451323,
+  "gpu_ms_bs1": 8.040316819997315,
+  "gpu_ms_bs32": 1.3845602231248222,
+  "cpu_ms_bs1": 130.73534257576588,
+  "hardware": {
+    "gpu": "Tesla T4",
+    "vram_gb": 15.6,
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_cores": 2,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  }
+}

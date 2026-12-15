@@ -1,0 +1,18 @@
+{
+  "model": "convnext_tiny",
+  "trial": 7,
+  "laptop": "A",
+  "lr": 4.259905140702187e-05,
+  "wd": 0.0025625210040238233,
+  "batch": 64,
+  "dropout": 0.06496075266773582,
+  "label_smoothing": 0.09514098524518676,
+  "aug": "light",
+  "frozen": 1,
+  "val_acc": 0.9633152173913043,
+  "val_f1": 0.9633948361035255,
+  "best_epoch": 10,
+  "epochs_run": 14,
+  "train_minutes": 3.0976210872332257,
+  "gpu": "Tesla T4"
+}
