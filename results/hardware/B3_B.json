@@ -1,8 +1,8 @@
 {
-  "gpu": "none",
-  "vram_gb": 0,
-  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "gpu": "Tesla T4",
+  "vram_gb": 15.6,
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
   "cpu_cores": 2,
-  "torch": "2.14.1+cpu",
-  "cuda": null
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0"
 }
