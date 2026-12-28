@@ -10,6 +10,39 @@ segment the pet in each photo. Random guessing gets 2.7 %.
 | 1 | Classical pipeline written from scratch: preprocessing, handcrafted features, frozen Swin-T features, BoVW, mRMR, K-NN | **89.70 %** (frozen Swin-T + K-NN) |
 | 2 | Deep learning in PyTorch: 3 fine-tuned classifiers, random search, U-Net, Mask R-CNN | **94.52 %** (tuned ConvNeXt-Tiny) |
 
+**For the TA**
+
+| What | Where |
+|---|---|
+| Final report | [`report/CSE480_Milestone2_Final_Report.pdf`](report/CSE480_Milestone2_Final_Report.pdf) (Milestone 1: [`CSE480_Milestone1_Final_Report.pdf`](report/CSE480_Milestone1_Final_Report.pdf)) |
+| Code | [`src/`](src), [`notebooks/`](notebooks), [`tests/`](tests) |
+| Runs: per-trial logs, training curves, hardware used | [`results/`](results) |
+| Result tables and figures | [`results/tables/`](results/tables), [`results/figures/`](results/figures) |
+| Trained models, dataset copy and everything above | [Google Drive project folder](https://drive.google.com/drive/folders/1n7mvA2kh0RKXKH83xQT2InSnTgwukdsS?usp=sharing) |
+
+## How to run
+
+**Quick check (a few minutes, no training).** `notebooks/B3_demo_milestone2.ipynb` reloads the trained U-Net and
+reproduces Table 2.2. The notebooks write to their folder, so use your own copy:
+
+1. In your Google Drive, make a folder named `Milestone (2)` and put `src/`, `splits/`, `results/` and `notebooks/` from
+   this repository in it.
+2. From the [Drive project folder](https://drive.google.com/drive/folders/1n7mvA2kh0RKXKH83xQT2InSnTgwukdsS?usp=sharing),
+   copy into it the `Dataset/` folder and, inside a `checkpoints/` folder, `semseg_best.pth` and `semseg_best.json`.
+3. Open `B3_demo_milestone2.ipynb` in Google Colab, choose **Runtime > Change runtime type > GPU**, then
+   **Runtime > Run all**, and allow the Drive access.
+
+Team members with edit access only need a shortcut to the project folder in *My Drive*.
+
+**Full training.** In the same folder, run the notebooks on a Colab GPU in this order:
+`A0`, `A1`, `A2`, `B1`, `B2`, `A3`. Set `SMOKE = True` in the first cell for a quick test on a few images. If Colab
+disconnects, run all again: finished work is skipped. For the same reason, leave out `results/` and
+`checkpoints/` if you want to train from zero.
+
+**Milestone 1.** `notebooks/milestone1_demo.ipynb` uses the cached features in `features/`.
+
+**Unit tests.** `pytest tests/test_m2.py`
+
 ## Data and the rule we never break
 
 The splits come from Milestone 1 (`splits/splits.csv`) and are never regenerated:
@@ -26,8 +59,8 @@ again reads that file instead of evaluating TEST again. Seed 42 is used everywhe
 ## Milestone 2
 
 Everything runs on Google Colab (Tesla T4 GPU) through seven notebooks in `notebooks/`. The code is in `src/m2/`,
-and the training and evaluation loops are our own (no Hugging Face `Trainer`, no Lightning). How to run it is in
-[`README_M2.md`](README_M2.md).
+and the training and evaluation loops are our own (no Hugging Face `Trainer`, no Lightning). How to run them is in
+[How to run](#how-to-run).
 
 | Notebook | What it does | Output |
 |---|---|---|
@@ -52,7 +85,7 @@ weights.
 | M1 best: frozen Swin-T + K-NN | 27.52 | 0 | 91.58 | 89.70 | 0.894 | | 53.4 |
 | ResNet-50 | 23.58 | 23.58 | 95.92 | 92.42 | 0.923 | 6.9 | 152.2 |
 | Swin-T | 27.55 | 26.35 | 95.79 | 92.91 | 0.928 | 19.6 | 173.6 |
-| **ConvNeXt-T** | 27.85 | 26.61 | **96.74** | **93.60** | **0.935** | 7.5 | 148.7 |
+| **ConvNeXt-T** | 27.85 | 26.61 | **96.74** | **93.59** | **0.935** | 7.5 | 148.7 |
 
 Fine-tuning Swin-T instead of freezing it adds **3.2 points** on TEST (89.70 to 92.91). ConvNeXt-T was best on VAL,
 so it is the one we tuned.
